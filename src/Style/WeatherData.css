@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Ruthie&display=swap");
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+#Information{
+    background: #92ffad;
+clip-path: path("M 10,20 L 60,20 A 10, 10 0,0,0 70, 10 L 70,10 A 10,10 0,0,1 80, 0 L 140,0 A 10,10 0,0,1 150,10 L 150 , 190 A 10,10 0,0,1 140,200 L 10,200 A 10,10 0,0,1 0,100 L 0,30 A 10,01 0,0,1 10, 20 Z"); 
+
+}
+#CityInput{
+    background: #1e6a13;
+    clip-path: inset(0.5px round 8px 0);
+    padding: 2px;
+    margin-bottom: 15px;
+
+    p{
+        font-size: 10px;
+        color: #ffffff;
+        font-weight: 300;
+    }
+}
+#Sub-Information{
+    /* background: #00ff66; */
+    clip-path: inset(0.5px round 8px 0);
+    padding: 10px;
+    background-color: transparent;
+    /* border: 1px solid rgb(0, 95, 163); */
+    padding-inline: 10px;
+    margin-top: 15px;
+    flex-direction: column;
+    gap: 8px;
+    
+
+    p{
+        font-size: 14px;
+        color: #949494;
+        /* font-weight: 10; */
+        margin-bottom: 2px;
+    }
+
+
+}
+#Welcome{
+font-family: Ruthie;
+color: rgb(0, 255, 242);
+
+
+}

@@ -1,0 +1,10 @@
+@import "tailwindcss/preflight"; 
+ @import "tailwindcss/utilities";
+/* @import'./tailwind.config.js';  */
+@import 'tailwindcss';
+
+
+@font-face {
+    font-family: 'Ruthin';
+    src: url("https://fonts.googleapis.com/css2?family=Ruthie&display=swap");
+}
