@@ -1,6 +1,6 @@
 import React, {useState} from 'react'
 import '../index.css'
-import SearchBtn from '../assets/Svgs/frame 1.svg'
+import SearchBtn from '../assets/Svgs/Frame 1.svg'
 const SearchBar = ({setCity}) => {
   const [search, setsearch] = useState ('') ;
    
